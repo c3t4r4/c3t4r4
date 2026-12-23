@@ -57,7 +57,7 @@ Bem-vindo(a) ao meu perfil no GitHub! Aqui você encontrará meus projetos, cont
 
 <!--START_SECTION:activity-->
 
-1. 🚀 Published release [v1.0.0](https://github.com/c3t4r4/Personal-MD-for-Antigravity/releases/tag/v1.0.0) in [c3t4r4/Personal-MD-for-Antigravity](https://github.com/c3t4r4/Personal-MD-for-Antigravity)
+1. 🚀 Published release [v1.0.0](https://github.com/c3t4r4/Personal-MD-for-OpenCode/releases/tag/v1.0.0) in [c3t4r4/Personal-MD-for-OpenCode](https://github.com/c3t4r4/Personal-MD-for-OpenCode)
 <!--END_SECTION:activity-->
 
 ## 🤝 Conecte-se comigo
